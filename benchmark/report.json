@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-11-29T22:26:48.677Z",
-  "doraPrice": 0.0038,
+  "timestamp": "2026-12-01T06:23:39.747Z",
+  "doraPrice": 0.0041,
   "machineTypes": {
     "12c-128G-Bare-metal": {
       "costs": {
         "2-1-1-5": {
           "baseUsd": 0.02,
           "finalUsd": 0.2,
-          "doraAmount": 53.13,
+          "doraAmount": 48.23,
           "multiplier": 10
         },
         "4-2-2-25": {
           "baseUsd": 0.5,
           "finalUsd": 5,
-          "doraAmount": 1328.35,
+          "doraAmount": 1205.84,
           "multiplier": 10
         },
         "6-3-3-125": {
           "baseUsd": 1,
           "finalUsd": 10,
-          "doraAmount": 2656.71,
+          "doraAmount": 2411.69,
           "multiplier": 10
         }
       }
     }
   },
-  "dora24hrChange": 4.79,
+  "dora24hrChange": 7.85,
   "previousReport": {
-    "timestamp": "2026-11-28T22:21:54.118Z",
-    "doraPrice": 0.0036
+    "timestamp": "2026-11-29T22:26:48.677Z",
+    "doraPrice": 0.0038
   }
 }
