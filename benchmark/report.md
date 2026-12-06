@@ -1,24 +1,24 @@
 # Benchmark Cost Report
 
-**Generated:** 12/6/2026, 06:34:58 (Beijing Time)
+**Generated:** 12/7/2026, 06:37:22 (Beijing Time)
 
 ## DORA Price
 
-**Current Price:** $0.0035
-**24h Change:** -3.17% 📉
+**Current Price:** $0.0036
+**24h Change:** +3.54% 📈
 
 **Comparison with Previous Report:**
-- Previous Price: $0.0033
-- Previous Time: 12/5/2026, 06:58:05
-- Price Change: +6.06%
+- Previous Price: $0.0035
+- Previous Time: 12/6/2026, 06:34:58
+- Price Change: +2.86%
 
 ## 12c-128G-Bare-metal
 
 | Scale | Base Cost (USD) | Multiplier | Final Cost (USD) | DORA Amount | Change |
 |-------|----------------|------------|------------------|-------------|--------|
-| 2-1-1-5 | $0.02 | 10x | $0.20 | 57.60 DORA | |
-| 4-2-2-25 | $0.50 | 10x | $5.00 | 1440.01 DORA | |
-| 6-3-3-125 | $1.00 | 10x | $10.00 | 2880.02 DORA | |
+| 2-1-1-5 | $0.02 | 10x | $0.20 | 55.83 DORA | |
+| 4-2-2-25 | $0.50 | 10x | $5.00 | 1395.69 DORA | |
+| 6-3-3-125 | $1.00 | 10x | $10.00 | 2791.39 DORA | |
 
 ## Calculation Formula
 
